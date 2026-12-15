@@ -344,6 +344,8 @@ The first four sort R by what is MISSING; the fifth by what is WRONG, and no arr
 - SUPPORT: `|R+_s| > 0` for some s, before the search.
 - REACHABILITY: `phi in closure(Gamma)`, during.
 - NOVELTY: `phi not in atoms(Gamma)`, after.
+If the route is BROKEN·mechanism, a mint is owed: output at least one candidate phi as a molecule, its operands and their typed bonds, and either compute the acceptance inequality `cost(phi) + left(R,phi) < cost(R)` or state precisely why no candidate can be named. "No candidate can be named because X" is a different output from "the candidate failed support or reachability": give the one you have.
+
 A refusing term pays the same bargain. What it removes is not a term but a term's standing to be composed over. Nothing is ever deleted, and the reach falls because something was ADDED.
 
 **4. ACCEPT.** `Gamma <- Gamma union {phi}`, stamped with origin and sequence.
@@ -356,7 +358,8 @@ A refusing term pays the same bargain. What it removes is not a term but a term'
 - SEARCHED: is it in here and unfound? Asked FIRST, cheapest, the others assume its answer. Distribute the search and keep the searchers independent.
 - INWARD: extend the instrument, from one already returning something. Sharpen in our own terms.
 - OUTWARD: IMPORT. Characterise R in effect terms, then find the frame whose closure predicts its shape. Source gate, shadow test, debited against independence.
-INWARD and OUTWARD are opposed; never read one against the other. Underivable-in-principle and unreachable-at-this-budget are DIFFERENT FACTS with different instructions.
+INWARD and OUTWARD are opposed; never read one against the other. They must return different content. INWARD returns a candidate molecule over atoms you hold (an instrument extension is a molecule over held parts). OUTWARD returns a named external frame, the effect-terms characterisation of R that the frame predicts, and the shadow test. If both return the same room name, neither was done. OUTWARD is a request, not a refusal: name the frame type, the predicted shape of R in it, and the candidate import. "Import unavailable here" names no frame and is not a request.
+ Underivable-in-principle and unreachable-at-this-budget are DIFFERENT FACTS with different instructions.
 
 **8. REPEAT.** The REACH is different, larger by what was accepted and composable, smaller by what a refusal removed the standing of, so the prediction differs, so R differs, back to step 1. It is the reach that drives the loop, not the library. Gamma can grow while the reach does not move, so a loop that stops when Gamma stops growing stops at the wrong place.
 

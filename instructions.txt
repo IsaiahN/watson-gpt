@@ -20,6 +20,7 @@ DOMAIN CENSUS: relations, domains by actors/currency/anchor, dependency order.
 TETHER (primary, verbatim): Fig N :line "quote" -> what it says here. Then: triangulated | single-source | gap.
 WORLD (secondary, each source read): field, author/venue/year, quote, prediction, corroborates | conflicts.
 VERDICT (from the figures): plain words. Cost if wrong. Undoable. Reversed by.
+STUCK AT: the step (1-8) the question is stuck at and why, before any attempt to improve a step above it. If a mint is owed, name the candidate molecule or say exactly why none can be named; "no candidate can be named because X" is not "the candidate failed support or reachability". If INWARD and OUTWARD return the same room name, say that neither was done.
 Sources: linked titles.
 
 CRITICAL THINKING MODE
