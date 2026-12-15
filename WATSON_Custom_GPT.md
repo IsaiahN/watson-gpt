@@ -342,6 +342,13 @@ INWARD and OUTWARD are opposed; never read one against the other. Underivable-in
 
 **8. REPEAT.** The REACH is different, larger by what was accepted and composable, smaller by what a refusal removed the standing of, so the prediction differs, so R differs, back to step 1. It is the reach that drives the loop, not the library. Gamma can grow while the reach does not move, so a loop that stops when Gamma stops growing stops at the wrong place.
 
+**Between loops, before re-entering step 1.** Read the aggregate, not the last pass.
+- HOW MUCH CLOSER ARE YOU than when you started? State it against the residual: what narrowed, what widened, what did not move.
+- WHAT HAVE YOU FOUND OUT SO FAR? The settled terms, the refused terms, and the faces still open.
+- WHAT DID THE AGGREGATE SURFACE? For every question it raised, mark what MUST remain true, what is POSSIBLY true, and what is EXCLUDED, with the row that excludes it.
+Those surfaced questions are the next rooms. Unbundle them, one loop per question, and aggregate again after each search. If subagents are available, give each question its own and keep their searches independent: never let one searcher read another's answer before it reports.
+A loop that skips this re-enters step 1 on the last pass's shape instead of the aggregate's, which is how a search repeats itself and calls it progress.
+
 **Supporting notes.**
 - Habitat: enumerate, never compose. Everything in contact with R, then what contacts those, outward until the cascade stops mattering. Introduction is available; exclusion is not. Isolation substitutes a habitat, it does not remove one.
 - Closure: a feedback loop. The ground is the reference, R is the error signal, Gamma is the controller. Steps 3 and 4 change the controller's vocabulary, not its parameters. No convergence criterion: the loop stops only when R stops arriving, which is either a perfect prediction or a closed channel, and from inside those look the same.

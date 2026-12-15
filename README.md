@@ -21,7 +21,7 @@ If the two disagree, the figure stands and the disagreement is reported as a sig
 
 The GPT states the question in effect terms, censuses the domains by actors, currency and anchor, quotes the governing figure lines verbatim before concluding, searches the world only as corroboration, triangulates independent sources, decides with the cost of being wrong and the evidence that would reverse the answer, and records the whole chain.
 
-Ask it for **critical thinking mode** and it walks the eight steps of the Tether loop formula: PERCEIVE, ROUTE, MINT, ACCEPT, SETTLE, PROMOTE, the three questions when nothing closes the gap, and REPEAT.
+Ask it for **critical thinking mode** and it walks the eight steps of the Tether loop formula: PERCEIVE, ROUTE, MINT, ACCEPT, SETTLE, PROMOTE, the three questions when nothing closes the gap, and REPEAT. Between loops it answers three questions about the aggregate: how much closer it is than when it started, what it has found so far, and which surfaced questions must remain true, are possibly true, or are excluded. Those become the next rooms, one loop per question, aggregated again after each search, with a subagent per question where available.
 
 ## Repository contents
 
