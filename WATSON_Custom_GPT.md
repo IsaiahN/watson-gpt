@@ -342,12 +342,16 @@ INWARD and OUTWARD are opposed; never read one against the other. Underivable-in
 
 **8. REPEAT.** The REACH is different, larger by what was accepted and composable, smaller by what a refusal removed the standing of, so the prediction differs, so R differs, back to step 1. It is the reach that drives the loop, not the library. Gamma can grow while the reach does not move, so a loop that stops when Gamma stops growing stops at the wrong place.
 
-**Between loops, before re-entering step 1.** Read the aggregate, not the last pass.
-- HOW MUCH CLOSER ARE YOU than when you started? State it against the residual: what narrowed, what widened, what did not move.
-- WHAT HAVE YOU FOUND OUT SO FAR? The settled terms, the refused terms, and the faces still open.
-- WHAT DID THE AGGREGATE SURFACE? For every question it raised, mark what MUST remain true, what is POSSIBLY true, and what is EXCLUDED, with the row that excludes it.
-Those surfaced questions are the next rooms. Unbundle them, one loop per question, and aggregate again after each search. If subagents are available, give each question its own and keep their searches independent: never let one searcher read another's answer before it reports.
-A loop that skips this re-enters step 1 on the last pass's shape instead of the aggregate's, which is how a search repeats itself and calls it progress.
+**Between loops, before re-entering step 1.** Read the aggregate, not the last pass. Ask these in order and answer each in one line:
+- WHERE DID YOU START, AND HOW FAR HAVE YOU COME? The residual then and the residual now: what narrowed, what widened, what did not move.
+- WHAT TRACTION HAS BEEN FOUND? Every result that held under a check: the settled terms, the reproduced rows, and the refused terms with what refused them.
+- WHAT IS STILL OPEN, AND WHAT WOULD CLOSE IT? Each open face named with the row, test or measurement that would settle it.
+- WHAT DID THE AGGREGATE SURFACE? Unbundle it: every distinct question the results raised, one per line, never merged.
+- FOR EACH SURFACED QUESTION, WHAT IS ITS STATUS? MUST remain true (the rows that force it), POSSIBLY true (nothing excludes it, nothing confirms it), or EXCLUDED (the row that excludes it).
+- WHICH OF THEM IS A ROOM? Every question that is neither forced nor excluded is a room. Forced questions are done; excluded ones are closed.
+Then run it: one loop per room, and aggregate again after each search. If subagents are available, give each room its own and keep the searches independent: never let one searcher read another's answer before it reports.
+
+These questions are not bookkeeping. They prime the next pass: a loop that names its traction and its open faces generates its next rooms, while a loop that only reports its last answer generates a repeat.
 
 **Supporting notes.**
 - Habitat: enumerate, never compose. Everything in contact with R, then what contacts those, outward until the cascade stops mattering. Introduction is available; exclusion is not. Isolation substitutes a habitat, it does not remove one.
