@@ -203,6 +203,21 @@ Six terms in two kinds, lockstep: states (space, time, energy) and structures (s
 
 Use: questions about first principles, what a system must have, or why a vocabulary can generate endless combinations without gaining a new capability.
 
+### Figure 14, The six readings and projections
+
+Provisional. The six readings: every term is an instrument, every reading is a projection. A reading is a use, not a term, and no reading is a seventh. No canonical line numbers exist for this figure yet, so the quotes carry none.
+
+- "Every term reads the web as itself."
+- "Each reading is complete for one question and blind to what the other readings hold: adjacency is not duration, an ordering is not a pathway, a pathway is not a direction."
+- "The projection is never the web: indiscernibility is not identity, and the lineage is kept even when the copy is perfect."
+- "The path and the tree are the same web under two instruments. The difference lives in the reading, not in the nodes."
+- "A frame cannot score itself with a quantity it also produces."
+- "A paradox is what a question looks like when the contact axis is removed; contact re-inserts it." And the mechanism: superposition (two or more readings held together without a selection rule), paradox (the superposition read as a contradiction because the rule is absent), contact (the ground's selection), dissolution ("the collapse of the superposition into the selected reading. The paradox was the superposition, not the object").
+- "The reading-composition is legal and unbounded, and its cost is the open question." The seven rules R1 to R7 price it: never compose within one kind, a reading consumes a term without spending what it reads, symmetric exchange, a projection of a projection is not free, invariance under relabeling, the no-seventh rule, and the record of the loss.
+- "The ground does not decay; the channel does."
+
+Use: questions about which reading a term gives, or when two readings of one web seem to contradict. The answer is usually that the paradox is the superposition, and contact is what dissolves it.
+
 ### Operators table, the eight
 
 Seven bonds plus negation. The bond carries what the operands do not.
