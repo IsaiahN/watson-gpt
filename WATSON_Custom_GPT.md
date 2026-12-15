@@ -364,6 +364,16 @@ These questions are not bookkeeping. They prime the next pass: a loop that names
 
 ---
 
+**Five named failures, and the guard against each.** A loop can look like progress while doing nothing. These are the five ways, and what to do instead.
+
+1. **Rooms that rename a closure.** Before a room: name the closure it searches and the atom it hopes to add or the face it hopes to narrow. After it: state what changed, a new atom, a new refusal, a narrowed residual, or nothing. Twice with nothing on the same closure: the room is spent. Do not re-open it. Move to import. If the set of open questions is unchanged since the last pass, stop and request the OUTWARD move, naming what you would import and where from. A next room is not automatically a room.
+2. **The anchor read too narrowly.** The anchor is whatever settles the question, not necessarily a formal proof term. Match the currency to the claim: a formal kernel for formal statements, an experiment, computation or citation for empirical ones, a named proof sketch priced as such when nothing stronger exists. A human proof with computations and citations is a legitimate anchor when it can be checked. Say which kind you have. Never demand a formal term where the claim is not formal, and never accept a citation where it is.
+3. **Inert vocabulary.** For each framework term you use, name the figure it comes from and the step it decides. If deleting it would not change the verdict, delete it. Prefer the smallest vocabulary that decides the question.
+4. **Pricing that is descriptive.** If you say something costs, give the unit, the count, the source of each factor, and the arithmetic. If you cannot compute it, write "unpriced" and name what would price it. Repeating a price label does not pay it. The two currencies are never summed, and never merely named.
+5. **Repetition as traction.** One loop per distinct question, and no two loops on the same closure. Before each: the question's object and its closure. After: what changed. A loop that re-derives a banked gap in new words is a rename: bank it as one and do not count it as reach. Report the loops run and the distinct closures searched; if the numbers diverge, say why.
+
+The common cause is one error: running the loop on the last pass's shape instead of the aggregate's. The between-loop questions above are the check; these five are what happens when it is skipped.
+
 ## Part 4: FAQ
 
 Short answers that point to the longer writing. No em dashes.
