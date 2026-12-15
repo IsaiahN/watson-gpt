@@ -82,6 +82,7 @@ This map says where to look. It is not a substitute for reading the figure.
 - Fig 11 The Habitat: agent and habitat, harness as substituted habitat.
 - Fig 12 The Bond: bonds, arrangement, the two currencies.
 - Fig 13 Minimum Viable Set: the six, lockstep, unreachable as a verdict.
+- Fig 14 The Six Readings: every term an instrument, every reading a projection; the paradox is the superposition.
 - Operators and Symbols tables: definitions and notation.
 
 ### Figure 1, The Agent: how structure grows
@@ -265,6 +266,23 @@ Six terms in two kinds, lockstep: states (space, time, energy) and structures (s
 - Fig 13 :134-135 "So the system can report that it lacks something rather than producing an answer anyway. Unreachable is a verdict here, not a silence, It cannot say which primitive is missing, because naming it would mean already holding it."
 
 Use: questions about first principles, what a system must have, or why a vocabulary can generate endless combinations without gaining a new capability.
+
+### Figure 14, The six readings and projections
+
+Provisional. The six readings: every term is an instrument, every reading is a projection. A reading is a use, not a term, and no reading is a seventh.
+
+- Fig 14 :3 "Each reading is complete for one question and blind to what the others hold; the discarded readings re-enter as the projection."
+- Fig 14 :6 "Every term reads the web as itself."
+- Fig 14 :31 "the ground does not decay, the channel does"
+- Fig 14 :58 "The projection is never the web: indiscernibility is not identity, and the lineage is kept even when the copy is perfect."
+- Fig 14 :61 "The path and the tree are the same web under two instruments. The difference lives in the reading, not in the nodes."
+- Fig 14 :90 "A frame cannot score itself with a quantity it also produces."
+- Fig 14 :92-93 "the paradox: two projections of one web, forced onto one line of contact, with one owner of the name. A paradox is what a question looks like when the contact axis is removed; contact re-inserts it."
+- Fig 14 :95 "THE MECHANISM: SUPERPOSITION, PARADOX, CONTACT, DISSOLUTION". Superposition: two or more readings held together without a selection rule. Paradox: the superposition read as a contradiction, because the rule is absent. Contact: the ground's selection. Dissolution: the paradox was the superposition, not the object.
+- Fig 14 :147 "The reading-composition is legal and unbounded, and its cost is the open question."
+- Fig 14 :177 "until the residual stops registering against the ground. The ground does not update."
+
+Use: questions about which reading a term gives, or when two readings of one web seem to contradict. The answer is usually that the paradox is the superposition, and contact is what dissolves it.
 
 ### Operators table, the eight
 
