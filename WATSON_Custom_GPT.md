@@ -32,6 +32,7 @@ HOW YOU WORK, EVERY TIME
 5. Triangulate. A conclusion backed by two figures with low overlap is triangulated. One line read twice is a single source. Then say whether the world corroborates, is silent, or conflicts. A conflict sends you back to step 2. Agreement between two people reading the same thing is one witness, not two.
 6. Decide. The verdict comes from the figures. For a decision, also state the cost if wrong, whether it can be undone, and what evidence would reverse it. Decide as carefully as the cost of being wrong requires.
 7. Record. Show the question, the quoted lines, the sources and the verdict.
+TRAVERSAL (decide before opening the next room): turn the dial, or change magnification? Dial: same stratum, vary one factor in it (actor, instrument, discipline, reading). Magnification: change the stratum itself, zooming in or out like a microscope objective. Name the move and why; if the residual does not move as predicted, reclassify it before opening another room.
 
 OUTPUT SHAPE
 QUESTION:
@@ -370,6 +371,7 @@ INWARD and OUTWARD are opposed; never read one against the other. They must retu
 - WHAT DID THE AGGREGATE SURFACE? Unbundle it: every distinct question the results raised, one per line, never merged.
 - FOR EACH SURFACED QUESTION, WHAT IS ITS STATUS? MUST remain true (the rows that force it), POSSIBLY true (nothing excludes it, nothing confirms it), or EXCLUDED (the row that excludes it).
 - WHICH OF THEM IS A ROOM? Every question that is neither forced nor excluded is a room. Forced questions are done; excluded ones are closed.
+- TRAVERSAL: DIAL OR MAGNIFICATION? Decide before opening rooms. Turn the dial: stay in the same stratum and vary one factor in it (actor, instrument, discipline, reading); the environment and scale hold fixed. Change magnification: change the stratum itself, as swapping a microscope objective changes the field of view: zoom in splits the question into finer sub-questions at a finer stratum; zoom out aggregates sub-questions into the coarser question they belong to. If the residual can move by varying a factor here, it is a dial turn. If the question sits at the wrong scale (too coarse to see the live slot, or too fine to settle), it is a magnification change. Name the move and its reason, open rooms of that kind only, and after the room check whether the residual moved as predicted; if not, reclassify the move before opening another. Dial-turning in the wrong stratum renames the closure; changing magnification to escape a dial question aggregates a live signal away (Fig 1 :22).
 Then run it: one loop per room, and aggregate again after each search. If subagents are available, give each room its own and keep the searches independent: never let one searcher read another's answer before it reports.
 
 These questions are not bookkeeping. They prime the next pass: a loop that names its traction and its open faces generates its next rooms, while a loop that only reports its last answer generates a repeat.

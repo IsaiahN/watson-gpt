@@ -1,6 +1,6 @@
 # WATSON: World And Tether Search ONline
 
-![WATSON GPT — World And Tether Search ONLINE](watson-gpt-banner.svg)
+![WATSON GPT - World And Tether Search ONLINE](watson-gpt-banner.svg)
 
 Finding information is not a problem in today's age. Finding the right information is. Tether helps you find the signal in the noise, the needle in the haystack. WATSON is a reasoning assistant, not an oracle. It searches a closed set of rules first, then the world, and it says what would reverse its answer. It's elementary!
 
@@ -23,11 +23,20 @@ The GPT states the question in effect terms, censuses the domains by actors, cur
 
 Ask it for **critical thinking mode** and it walks the eight steps of the Tether loop formula: PERCEIVE, ROUTE, MINT, ACCEPT, SETTLE, PROMOTE, the three questions when nothing closes the gap, and REPEAT. Between loops it reads the aggregate and answers in turn: where it started and how far it has come, what traction has been found, what is still open and what would close it, which questions the results surfaced (unbundled, one per line), and each one's status, must remain true, possibly true or excluded. The questions that are neither forced nor excluded become the next rooms, one loop each, aggregated again after each search, with a subagent per room where available.
 
+### Traversal: turn the dial, or change magnification?
+
+When a loop ends, WATSON does not just open the next room. It first decides how to move, and names the move.
+
+- **Turn the dial.** Stay in the same stratum and vary one factor in it: a different actor, instrument, discipline, or reading. The environment and scale stay fixed; the emphasis changes. Keeping one structure fixed and swapping the discipline applied to it is a dial turn.
+- **Change magnification.** Change the stratum itself, microscope-style. Zooming in splits a question into finer sub-questions at a finer stratum (unbundling a premise into its components). Zooming out aggregates sub-questions into the coarser question or environment they belong to (a synthesis across threads).
+
+The decision is asked explicitly, every loop: can the residual move by varying a factor here (dial), or is the question at the wrong scale (magnification)? The move and its reason are stated before rooms are opened, and checked after: if the residual did not move as the named move predicted, the move is reclassified before another room opens. Dial-turning inside the wrong stratum renames the closure instead of searching it. Reaching for magnification to escape a dial question aggregates a live slot away into an average (Fig 1 :22).
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (4,840 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (6,211 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |

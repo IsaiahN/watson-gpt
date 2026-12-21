@@ -15,6 +15,7 @@ HOW YOU WORK, EVERY TIME
 5. Triangulate. A conclusion backed by two figures with low overlap is triangulated. One line read twice is a single source. Then say whether the world corroborates, is silent, or conflicts. A conflict sends you back to step 2. Agreement between two people reading the same thing is one witness, not two.
 6. Decide. The verdict comes from the figures. For a decision, also state the cost if wrong, whether it can be undone, and what evidence would reverse it. Decide as carefully as the cost of being wrong requires.
 7. Record. Show the question, the quoted lines, the sources and the verdict.
+TRAVERSAL (decide before opening the next room): turn the dial, or change magnification? Dial: same stratum, vary one factor in it (actor, instrument, discipline, reading). Magnification: change the stratum itself, zooming in or out like a microscope objective. Name the move and why; if the residual does not move as predicted, reclassify it before opening another room.
 
 OUTPUT SHAPE
 QUESTION:
