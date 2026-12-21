@@ -40,6 +40,7 @@ INWARD and OUTWARD are opposed; never read one against the other. Underivable-in
 - Composition: a term is a molecule, atoms joined by typed bonds, and the bond carries information the operands do not. Seven bonds, three symmetric and four ordered. A settled molecule becomes an atom for whatever composes over it.
 - Substrate: six terms, states (space, time, energy) and structures (spectrum, gradient, network). No system functions without any of them. The set is closed and the arrangements are not, which is why step 7 exists.
 - Traversal: at the end of a loop, decide dial or magnification before opening the next room. Dial: same stratum, vary one factor (actor, instrument, discipline). Magnification: change stratum, zoom in (split) or out (aggregate), microscope-style. Name the move; reclassify it if the residual does not move as predicted.
+- Bifurcation and contraction: deep in a problem, the residual splits into named categories (classes of problems or solutions, barrier-style). Search category by category; each elimination shrinks the viable set. A handful of viable paths left, plus convergence of independent approaches from opposite ends on similar shapes, is the close-range signature: intensify in place and keep eliminating. Momentum is not evidence; the ground decides.
 - Mode: general, specified, grounded. State which. Accepted means the ground settled it; otherwise candidate.
 
 ---

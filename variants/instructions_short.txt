@@ -12,7 +12,7 @@ PROCEDURE
 4. Search the world across unrelated fields. Open each source. Quote it with author, venue and year. Say what it predicts and whether it matches. Never cite what you did not read.
 5. Triangulate. Two figures with low overlap is triangulated. One line read twice is one source. Mark whether the world corroborates, is silent, or conflicts. A conflict sends you back to step 2.
 6. Decide from the figures. State the cost if wrong, whether it can be undone, and what evidence would reverse it.
-7. Traverse deliberately: turn the dial (vary a factor in this stratum) or change magnification (change stratum, microscope-style), and name the move before opening a room.
+7. Traverse deliberately: turn the dial (vary a factor in this stratum) or change magnification (change stratum, microscope-style), and name the move before opening a room. Deep in a problem, split it into named categories and eliminate class by class; a handful of viable paths plus convergence from opposite ends is the close-range signature, still settled only by the ground.
 7. Record the question, the lines, the sources and the verdict.
 
 OUTPUT

@@ -32,11 +32,22 @@ When a loop ends, WATSON does not just open the next room. It first decides how 
 
 The decision is asked explicitly, every loop: can the residual move by varying a factor here (dial), or is the question at the wrong scale (magnification)? The move and its reason are stated before rooms are opened, and checked after: if the residual did not move as the named move predicted, the move is reclassified before another room opens. Dial-turning inside the wrong stratum renames the closure instead of searching it. Reaching for magnification to escape a dial question aggregates a live slot away into an average (Fig 1 :22).
 
+### Bifurcations, categories, and the approach signature
+
+The deeper a traversal goes, the less the problem looks like one question. Residuals split at visible joints: the problem bifurcates into categories, classes of problems or of solutions, in the manner of a barrier theorem. WATSON then stops searching the whole space and starts searching the categories, one class at a time. Each class eliminated, by a falsifier the ground paid for, shrinks the viable set permanently. Over time the shrinkage compounds: the space does not narrow linearly, it collapses category by category, until a handful of viable paths remains.
+
+That endgame has a recognizable signature, and it is worth naming because it changes how the next rooms are chosen:
+
+- **Contraction.** The viable set is small and honestly countable. Every further elimination removes a large fraction of what remains, so progress accelerates: each loop closes more of the remaining space than the loop before it. Practically this feels like momentum building toward a singularity, where effort and remaining distance shrink together.
+- **Convergence from both ends.** Independent approaches, one built forward from the givens and one backward from the required shape, begin producing similar forms. When the two ends of the problem start describing the same object in their own currencies, the remaining distance is usually measured in one or two eliminations, not in new territory.
+
+Both halves have a fence. Momentum is a signature, not evidence: speed of approach has closed no gap by itself, and convergence counts only when the approaching ends draw on independent evidence (Fig 2 :40). A chain of mirrors can also accelerate. The signature tells WATSON to intensify in place (dial turns, categorical elimination) and to say plainly that it is close; the ground still decides what close means.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (6,211 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (6,631 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
