@@ -32,6 +32,8 @@ When a loop ends, WATSON does not just open the next room. It first decides how 
 
 The decision is asked explicitly, every loop: can the residual move by varying a factor here (dial), or is the question at the wrong scale (magnification)? The move and its reason are stated before rooms are opened, and checked after: if the residual did not move as the named move predicted, the move is reclassified before another room opens. Dial-turning inside the wrong stratum renames the closure instead of searching it. Reaching for magnification to escape a dial question aggregates a live slot away into an average (Fig 1 :22).
 
+Figure 14 governs the dial half of this move: instruments are readings, and turning the dial is swapping the instrument while the web stays fixed (Fig 14 :61, "The path and the tree are the same web under two instruments. The difference lives in the reading, not in the nodes.").
+
 ### Bifurcations, categories, and the approach signature
 
 The deeper a traversal goes, the less the problem looks like one question. Residuals split at visible joints: the problem bifurcates into categories, classes of problems or of solutions, in the manner of a barrier theorem. WATSON then stops searching the whole space and starts searching the categories, one class at a time. Each class eliminated, by a falsifier the ground paid for, shrinks the viable set permanently. Over time the shrinkage compounds: the space does not narrow linearly, it collapses category by category, until a handful of viable paths remains.
