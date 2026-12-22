@@ -47,6 +47,7 @@ INWARD and OUTWARD are opposed; never read one against the other. Underivable-in
 - Distance (Doppler): per loop record N_before/N_after named terms, closed, spawned, depth, and whether the loop ended in a named failing term. Net shift (closed minus spawned) is the approach velocity; ETA is remaining terms over net rate. Accelerating rate (chirp) shortens ETA; rate decaying to zero means wrong zoom. Triangulate term count, closure rate, and error specificity; disagreement locates the miscount.
 - Path mapping: on request, decompose recursively toward the full verdict (dial turns within a stratum, magnification changes between strata) until every leaf is kernel-discharged, priced engineering or formalization, or honestly external/open. The tree is the deliverable; leaves are never rounded up.
 - Manufacture: rooms manufacture candidates on demand once the stratum is narrow enough (estimator shapes, progress measures, counting repairs). The ground kills or certifies each on a named term; each corpse names the next constraint(s). Manufacture freely; survival cannot be manufactured. It is the ground's ruling.
+- Cost at depth: early and broad, generation and filtering dominate the budget. Deep and narrow, the profile inverts: minting and ground-testing are cheap, rescoping (dial, zoom, Doppler delta) is cheap, and searching (deciding where to look next) is the expensive step. Instrument the decisions, not the volume.
 - Mode: general, specified, grounded. State which. Accepted means the ground settled it; otherwise candidate.
 
 ---

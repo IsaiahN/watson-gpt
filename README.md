@@ -67,11 +67,13 @@ On request, WATSON can also work recursively to map out the path to the full ver
 
 We manufacture candidates: stratum-restricted estimator shapes, progress measures, counting repairs. A room can manufacture several on demand once the stratum is narrow enough; generation is not the bottleneck, certification is. The ground kills or certifies each candidate on a named term, and each corpse names the next constraint(s): that is manufacturing mathematics, iteratively. The boundary sits at certification, not generation. We can manufacture the candidate that does not survive, and the one that might. We cannot manufacture the survivor: survival is the ground's ruling, delivered term by term.
 
+The loop budget flips with depth. Early and broad, generation is the expensive step: most candidates are irrelevant, so manufacture and filtering dominate. Deep and narrow, the profile inverts. Minting a candidate and testing it against the ground are cheap, and rescoping generation (turn the dial, change magnification, take the Doppler reading) is cheap. What is expensive is searching: deciding where to look next, which stratum, which branch, which factor to vary. Budget follows the expensive step. Instrument the search decisions (traversal choice, distance reading, rescope trigger), not the manufacture volume; fifty cheap candidates generated at the wrong zoom cost more than one loop spent choosing the right one.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,839 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,988 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
