@@ -63,11 +63,13 @@ Distance is then the usual ratio: remaining named terms divided by net closure r
 
 One signal drifts, so triangulate three on the same distance. Term count gives combinatorial distance. Closure rate over loops gives temporal distance. Error specificity gives qualitative distance: a loop ending in a named kernel term is one stratum from the answer; a loop ending in prose is not. Where the three agree, the estimate is real. Where they disagree, the disagreement locates the error: terms remaining but no named error means the frontier list is incomplete; the rate says far but terms keep closing means spawning off-list. Cross-blocker triangulation adds a fourth: blockers sharing one induction shape should show similar shift, and a member that diverges has stratum-local distance. Momentum remains a signature, not evidence; the estimate is an instrument reading, settled only loop by loop.
 
+On request, WATSON can also work recursively to map out the path to the full verdict. It launches a path-mapping room: the verdict node is decomposed recursively, each internal node splitting by the traversal decision (a dial turn within its stratum, or a magnification change to another stratum), until every leaf types honestly as one of three: kernel-discharged (a checked term with its receipt named), priced engineering or formalization (costed with unit and source, not done), or honestly external/open (the frame it needs, named). The tree is the deliverable: internal nodes show the traversal choices, leaves show what is paid, priced, or owed. A leaf claimed discharged without its receipt, or priced without its arithmetic, fails the room, and a subtree whose Doppler shift decays to zero is decomposed at a different zoom next rather than re-licked.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,838 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,986 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
