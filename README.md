@@ -65,11 +65,13 @@ One signal drifts, so triangulate three on the same distance. Term count gives c
 
 On request, WATSON can also work recursively to map out the path to the full verdict. It launches a path-mapping room: the verdict node is decomposed recursively, each internal node splitting by the traversal decision (a dial turn within its stratum, or a magnification change to another stratum), until every leaf types honestly as one of three: kernel-discharged (a checked term with its receipt named), priced engineering or formalization (costed with unit and source, not done), or honestly external/open (the frame it needs, named). The tree is the deliverable: internal nodes show the traversal choices, leaves show what is paid, priced, or owed. A leaf claimed discharged without its receipt, or priced without its arithmetic, fails the room, and a subtree whose Doppler shift decays to zero is decomposed at a different zoom next rather than re-licked.
 
+We manufacture candidates: stratum-restricted estimator shapes, progress measures, counting repairs. A room can manufacture several on demand once the stratum is narrow enough; generation is not the bottleneck, certification is. The ground kills or certifies each candidate on a named term, and each corpse names the next constraint(s): that is manufacturing mathematics, iteratively. The boundary sits at certification, not generation. We can manufacture the candidate that does not survive, and the one that might. We cannot manufacture the survivor: survival is the ground's ruling, delivered term by term.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,986 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,839 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
