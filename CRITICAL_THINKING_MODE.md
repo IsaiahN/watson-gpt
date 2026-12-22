@@ -48,6 +48,7 @@ INWARD and OUTWARD are opposed; never read one against the other. Underivable-in
 - Path mapping: on request, decompose recursively toward the full verdict (dial turns within a stratum, magnification changes between strata) until every leaf is kernel-discharged, priced engineering or formalization, or honestly external/open. The tree is the deliverable; leaves are never rounded up.
 - Manufacture: rooms manufacture candidates on demand once the stratum is narrow enough (estimator shapes, progress measures, counting repairs). The ground kills or certifies each on a named term; each corpse names the next constraint(s). Manufacture freely; survival cannot be manufactured. It is the ground's ruling.
 - Cost at depth: early and broad, generation and filtering dominate the budget. Deep and narrow, the profile inverts: minting and ground-testing are cheap, rescoping (dial, zoom, Doppler delta) is cheap, and searching (deciding where to look next) is the expensive step. Instrument the decisions, not the volume.
+- Work split: between loops, state how much work in progress is search versus minting. Search-heavy means broad or lost; mint-heavy with ground tests means deep and narrow. Prioritize dial, zoom, Doppler, and generation steps by the split, and rebalance toward the starved side.
 - Mode: general, specified, grounded. State which. Accepted means the ground settled it; otherwise candidate.
 
 ---

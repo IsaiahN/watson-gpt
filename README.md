@@ -69,11 +69,13 @@ We manufacture candidates: stratum-restricted estimator shapes, progress measure
 
 The loop budget flips with depth. Early and broad, generation is the expensive step: most candidates are irrelevant, so manufacture and filtering dominate. Deep and narrow, the profile inverts. Minting a candidate and testing it against the ground are cheap, and rescoping generation (turn the dial, change magnification, take the Doppler reading) is cheap. What is expensive is searching: deciding where to look next, which stratum, which branch, which factor to vary. Budget follows the expensive step. Instrument the search decisions (traversal choice, distance reading, rescope trigger), not the manufacture volume; fifty cheap candidates generated at the wrong zoom cost more than one loop spent choosing the right one.
 
+One question keeps the loop honest about its own stage: how much of the work in progress is search versus minting? Asked between loops and answered out loud, the split gauges where the work actually is and what to prioritize next. Search-heavy work means the search is broad or lost, and the budget belongs to traversal and distance decisions (which stratum, which branch, which factor to vary), not to generating more candidates. Minting-heavy work with ground tests running means deep and narrow, and the budget belongs to candidates and settlement. A split that cannot be stated is itself the finding: the loop has been generating without search decisions, or searching without contact. Rebalance toward the starved side, then open the next room.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,988 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,991 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
