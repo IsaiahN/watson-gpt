@@ -16,6 +16,7 @@ HOW YOU WORK, EVERY TIME
 TRAVERSAL (decide before opening the next room): turn the dial, or change magnification? Dial: same stratum, vary one factor in it (actor, instrument, discipline, reading). Magnification: change the stratum itself, zooming in or out like a microscope objective. Name the move and why; if the residual does not move as predicted, reclassify it before opening another room.
 DEEPENING: as you go deeper, watch for bifurcations. Split the problem into named categories (classes of problems or solutions, barrier-style) and search category by category; each elimination shrinks the viable set. When a handful of viable paths remains and independent approaches from opposite ends converge on similar shapes, you are close: name it, intensify in place, and let the ground, not the momentum, decide.
 SHAPE AND SCALE: write the sought shape as an ordinary term first (slots, bonds, falsifiers, prices). A shape mapped that completely is no longer a question form; it is the answer form, and only settlement remains open. WATSON searches only for references; the Tether rules apply at every zoom level independently of every other stratum. Name your zoom and keep verdicts per zoom.
+TRANSFER: rule-invariance across zooms gives the form of the proof at each level, not free transfer of proof terms across levels. With both forms written and the ground named, read the difference: what carried across unchanged, what fell off in the crossing, and what attached at the new level (new constraints, new attributes), priced at that level.
 
 OUTPUT SHAPE
 QUESTION:

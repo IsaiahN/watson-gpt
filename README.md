@@ -51,11 +51,13 @@ In the Tether, the sought shape is written down first as an ordinary term: its s
 
 WATSON's searches feed that shape and nothing else. It searches only for references: figure lines that govern the question, and world sources that corroborate or strain those lines. The rules that judge the references are not found by searching. They are the Tether's, and they apply at every zoom level independently of every other stratum: the same loop at pattern level, episode level, and lineage level, because only the actors, the currency, and the anchor change (Fig 4 :20-21). Settled readings at one level become operands read by the same six terms at the next (Fig 14 :210-212). So: name your zoom, keep verdicts per zoom, and never let a verdict earned at one magnification pose as earned at another. A shape settled at pattern level is a candidate at episode level, priced there on its own record, in its own currency.
 
+Rule-invariance across zooms gives the form of the proof at each level, not free transfer of proof terms across levels. Because both forms are written in the same vocabulary and the ground is named, the transfer is auditable rather than free or forbidden: set the level forms side by side and read the difference. What carried across unchanged is invariant. What fell off in the crossing is round-trip loss (Fig 4), recorded as residual. What attached at the new level, new constraints and new attributes, is priced at that level, in that level's currencies. A verdict earned at one zoom enters another zoom only through this ledger, never by analogy.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,012 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,363 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
