@@ -53,11 +53,13 @@ WATSON's searches feed that shape and nothing else. It searches only for referen
 
 Rule-invariance across zooms gives the form of the proof at each level, not free transfer of proof terms across levels. Because both forms are written in the same vocabulary and the ground is named, the transfer is auditable rather than free or forbidden: set the level forms side by side and read the difference. What carried across unchanged is invariant. What fell off in the crossing is round-trip loss (Fig 4), recorded as residual. What attached at the new level, new constraints and new attributes, is priced at that level, in that level's currencies. A verdict earned at one zoom enters another zoom only through this ledger, never by analogy.
 
+This is also why the Tether pays only once the search is narrow and deep enough. Early and broad, outputs are too diffuse to use: the residual is coarse, generated candidates are relevant to nothing in particular, and the only moves that pay are class-level definitions, barrier-style partitions that cut the space by eliminating whole categories at once. Depth changes the economics. Once the residual is localized per slot and the viable set has contracted to a handful, generation flips in your favor: candidates generated inside the narrowed class arrive relevant by construction, dial turns and magnification changes are cheap to choose between, and the ground stops returning bare pass or fail and starts steering, its settlements and refusals telling the next loop which factor to vary, which zoom to take, and what to generate next. Two fences keep the dividend honest: narrowness is achieved by falsifier, never by shrinking the question until it fits the available budget; and a narrow search in the wrong stratum is precision wasted (Fig 3), useful only as a faster way to learn where the break is.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,363 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,754 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
