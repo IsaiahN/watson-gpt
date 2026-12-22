@@ -41,6 +41,7 @@ INWARD and OUTWARD are opposed; never read one against the other. Underivable-in
 - Substrate: six terms, states (space, time, energy) and structures (spectrum, gradient, network). No system functions without any of them. The set is closed and the arrangements are not, which is why step 7 exists.
 - Traversal: at the end of a loop, decide dial or magnification before opening the next room. Dial: same stratum, vary one factor (actor, instrument, discipline). Magnification: change stratum, zoom in (split) or out (aggregate), microscope-style. Name the move; reclassify it if the residual does not move as predicted.
 - Bifurcation and contraction: deep in a problem, the residual splits into named categories (classes of problems or solutions, barrier-style). Search category by category; each elimination shrinks the viable set. A handful of viable paths left, plus convergence of independent approaches from opposite ends on similar shapes, is the close-range signature: intensify in place and keep eliminating. Momentum is not evidence; the ground decides.
+- Shape as answer, and scale: write the sought shape as an ordinary term first (slots, bonds, falsifiers, prices). Mapped completely enough, the shape is the answer in form; only settlement remains open. WATSON searches only for references. The Tether rules apply at every zoom level independently (Fig 4 :20-21; Fig 14 :210-212): name your zoom, keep verdicts per zoom.
 - Mode: general, specified, grounded. State which. Accepted means the ground settled it; otherwise candidate.
 
 ---

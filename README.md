@@ -45,11 +45,17 @@ That endgame has a recognizable signature, and it is worth naming because it cha
 
 Both halves have a fence. Momentum is a signature, not evidence: speed of approach has closed no gap by itself, and convergence counts only when the approaching ends draw on independent evidence (Fig 2 :40). A chain of mirrors can also accelerate. The signature tells WATSON to intensify in place (dial turns, categorical elimination) and to say plainly that it is close; the ground still decides what close means.
 
+### When a shape becomes the answer
+
+In the Tether, the sought shape is written down first as an ordinary term: its slots, its bonds, its falsifiers, its prices, bound like any other term so it accrues a residual (Fig 5 :65-66). Carried far enough, that mapping is complete enough to stop being a question form. The shape, fully specified, is the answer in form; what remains open is only whether the ground settles it. A completely mapped shape does not stay a question. It becomes the answer's skeleton, and the remaining work is settlement, not formulation.
+
+WATSON's searches feed that shape and nothing else. It searches only for references: figure lines that govern the question, and world sources that corroborate or strain those lines. The rules that judge the references are not found by searching. They are the Tether's, and they apply at every zoom level independently of every other stratum: the same loop at pattern level, episode level, and lineage level, because only the actors, the currency, and the anchor change (Fig 4 :20-21). Settled readings at one level become operands read by the same six terms at the next (Fig 14 :210-212). So: name your zoom, keep verdicts per zoom, and never let a verdict earned at one magnification pose as earned at another. A shape settled at pattern level is a candidate at episode level, priced there on its own record, in its own currency.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (6,631 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,012 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
