@@ -55,11 +55,19 @@ Rule-invariance across zooms gives the form of the proof at each level, not free
 
 This is also why the Tether pays only once the search is narrow and deep enough. Early and broad, outputs are too diffuse to use: the residual is coarse, generated candidates are relevant to nothing in particular, and the only moves that pay are class-level definitions, barrier-style partitions that cut the space by eliminating whole categories at once. Depth changes the economics. Once the residual is localized per slot and the viable set has contracted to a handful, generation flips in your favor: candidates generated inside the narrowed class arrive relevant by construction, dial turns and magnification changes are cheap to choose between, and the ground stops returning bare pass or fail and starts steering, its settlements and refusals telling the next loop which factor to vary, which zoom to take, and what to generate next. Two fences keep the dividend honest: narrowness is achieved by falsifier, never by shrinking the question until it fits the available budget; and a narrow search in the wrong stratum is precision wasted (Fig 3), useful only as a faster way to learn where the break is.
 
+### Estimating distance: the Doppler instrument
+
+No loop counter tells you in advance how many loops remain. What is measurable per loop is the shift. Instrument every loop record with the same fields: named open terms before and after (N_before, N_after) on that blocker's frontier, terms closed and terms spawned, the zoom depth of the current stratum, and whether the loop ended in a named failing term from the ground or in a vague obstruction. Net shift is closed minus spawned. Positive net shift is blueshift: the frontier is approaching. Negative is redshift: the space is opening faster than it is closing, and generation is spawning terms off-list.
+
+Distance is then the usual ratio: remaining named terms divided by net closure rate per loop, assumption stated, error bar from signal disagreement. The second-order term matters more than the first. If the closure rate itself accelerates (a chirp), the estimate shortens nonlinearly and the generative phase has kicked in. If the rate decays toward zero while terms remain, the binding constraint is zoom, not persistence: change magnification instead of pressing on.
+
+One signal drifts, so triangulate three on the same distance. Term count gives combinatorial distance. Closure rate over loops gives temporal distance. Error specificity gives qualitative distance: a loop ending in a named kernel term is one stratum from the answer; a loop ending in prose is not. Where the three agree, the estimate is real. Where they disagree, the disagreement locates the error: terms remaining but no named error means the frontier list is incomplete; the rate says far but terms keep closing means spawning off-list. Cross-blocker triangulation adds a fourth: blockers sharing one induction shape should show similar shift, and a member that diverges has stratum-local distance. Momentum remains a signature, not evidence; the estimate is an instrument reading, settled only loop by loop.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,754 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (8,052 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
