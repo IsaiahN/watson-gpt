@@ -82,11 +82,25 @@ How they are used, in order:
 3. **One template, grafted into any field.** Turn the constraint list into a general logic question that serves as a template for other domains and fields of study, applied for every field and every use case by actors, currencies, and anchor. The imported overlay is that template worked out: census first, generate candidate bonds from the specific use case, then test them.
 4. **Index by the sought shape.** Since you know what type of structure the answer has, build the index on your constraints: with every iterative search, sort the research field list by the qualities that best match the constraints and attributes needed, so you are not searching blindly. You will likely find many corollaries and analogues; if you are lucky, you will find an import you can translate back into your actual field's query.
 
+### Why it works, and the steps in order
+
+Why it works:
+
+- A field's vocabulary is a projection of Figure 13's six atoms (Fig 14). The self-insert template strips local causes and keeps the invariant effect shape: actors, separate currencies, pinned anchor, and the existence versus exact multiplicity versus exact-half `2^(n-1)` boundary. That lets one typed question be asked of any field.
+- Effects travel, causes do not (Fig 6 :30): network-to-circuit transfer works because adjacency, capacity, min-cut and routing map to circuit query topology (C14, C31, C40, C46), not because asphalt resembles fibre. Relatedness is not an exchangeable-currency bond (room 66).
+- Negative carving: every qualitative refusal is booked additively with its exact failing term, price and falsifier. Re-sorting against the enlarged ledger sharpens the next question without re-widening tolerance [A] or claiming impossibility outside the declared closure [D].
+- Generation before testing: grading what a field already lists gave Track B 0 import paths across 180 fields; generating candidate bonds from each field's own load-bearing property gave 40 on the same 40 fields once the template was applied. Manufacture is free; survival is decided by the ground.
+- Sorted, not blind: math-formal fields already carry exact integers, finiteness and ordering; network fields carry cut structure that transfers to circuits.
+
+The steps, explicitly: import; pick the highest-ranked field; open its exact Wikipedia article; extract use cases and linked sub-topics; fill all 9 self-insert slots per use case; generate at least 2 named candidate bonds and at least 2 deeper subcases before testing (a bare NO-MATCH is a protocol violation); run D1-D5 (unbundle; finite ground; S1/S2 shadow first; guard and score; settlement boundary); append each bond with its status and unpaid kernel obligation to the library; book new refusals additively; re-sort; repeat. Authority boundary throughout: the figures decide, the world corroborates; SURVIVES-FINITE and TRANSLATABLE-IMPORT-PATH are never proofs; CROSSES increments only on a kernel receipt (EXIT=0, trio axioms, 0 sorryAx).
+
+The last cases (D1-D5 testing, the settlement boundary, CROSSES on a kernel receipt) are mainly for Lean work: they govern when a generated bond is claimed as a formal term. In a non-Lean search the same steps run with settlement matched to the claim (an opened primary source, an exact enumeration, a controlled experiment), and no kernel receipt is promised or implied.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,620 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,934 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
@@ -94,6 +108,9 @@ How they are used, in order:
 | [`WATSON_Custom_GPT.md`](WATSON_Custom_GPT.md) | The single file that contains all five parts together, for anyone who wants the whole thing in one document. |
 | [`research_field_taxonomy.md`](research_field_taxonomy.md) | Imported knowledge file: 1,303 research fields on four independent axes (hierarchy, function, Figure 13 composition, analogue families), with Wikipedia anchors. Attach as a knowledge file. |
 | [`self_insert_generative_overlay.md`](self_insert_generative_overlay.md) | Imported knowledge file: the generative self-insert template (actors, currencies, anchor; proposed mechanism; falsifier; price) to graft into any field or use case. Attach as a knowledge file. |
+| [`constraint_sorted_field_priority.md`](constraint_sorted_field_priority.md) | Imported knowledge file: every field scored by C1..C48 constraint engagement, math formality and network-to-circuit transfer, best match first. |
+| [`generative_worklist.md`](generative_worklist.md) · [`generative_worklist.json`](generative_worklist.json) | Imported knowledge files: the three disjoint track slices in sorted order (10 fields per room), worked top-down. |
+| [`generative_bond_library.md`](generative_bond_library.md) | Imported index header for the navigable bond library: schema, status vocabulary, and the rule that CROSSES moves only on a kernel receipt. |
 | [`variants/`](variants/) | Alternate formats for the major GPT publishing surfaces. See below. |
 | [`watson-gpt-banner.svg`](watson-gpt-banner.svg) · [`favicon.svg`](favicon.svg) | Brand assets: the Sherlock Holmes styled banner and a matching square favicon, both SVG. |
 
