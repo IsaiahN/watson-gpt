@@ -71,16 +71,29 @@ The loop budget flips with depth. Early and broad, generation is the expensive s
 
 One question keeps the loop honest about its own stage: how much of the work in progress is search versus minting? Asked between loops and answered out loud, the split gauges where the work actually is and what to prioritize next. Search-heavy work means the search is broad or lost, and the budget belongs to traversal and distance decisions (which stratum, which branch, which factor to vary), not to generating more candidates. Minting-heavy work with ground tests running means deep and narrow, and the budget belongs to candidates and settlement. A split that cannot be stated is itself the finding: the loop has been generating without search decisions, or searching without contact. Rebalance toward the starved side, then open the next room.
 
+### The field taxonomy, constraint sorting, and the self-insert template
+
+WATSON now carries two imported knowledge files. `research_field_taxonomy.md` indexes 1,303 research fields on four independent axes (type hierarchy, function, Figure 13 core composition, and the analogue families AF-01 to AF-20 with corollaries COR-01 to COR-07), each field resolved to its Wikipedia article where one exists. `self_insert_generative_overlay.md` is the generative self-insert template: a general logic question with named slots, to be filled from a field's specific use case rather than its label.
+
+How they are used, in order:
+
+1. **Prefer fields that already compute.** Your knowledge of the different fields helps here: choose the ones that already use math in some base form, since that makes transfer easier, and network fields too, since network structure transfers to circuits. Keep a running list of the constraints and attributes that describe the shape of the desired result. The list grows as you search and test against the ground, and the qualitative refusal data informs the next search's constraints additively, like barrier arguments or negative carving. That list is what sorts the field list.
+2. **Restart from the beginning.** Nearly every field and subfield should yield something: an import, or at minimum named candidates to test. As new subcases and deeper cases from each field's own material are added, the library becomes vast and easy to navigate.
+3. **One template, grafted into any field.** Turn the constraint list into a general logic question that serves as a template for other domains and fields of study, applied for every field and every use case by actors, currencies, and anchor. The imported overlay is that template worked out: census first, generate candidate bonds from the specific use case, then test them.
+4. **Index by the sought shape.** Since you know what type of structure the answer has, build the index on your constraints: with every iterative search, sort the research field list by the qualities that best match the constraints and attributes needed, so you are not searching blindly. You will likely find many corollaries and analogues; if you are lucky, you will find an import you can translate back into your actual field's query.
+
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,991 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,620 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |
 | [`DIRECTORY_LISTING.md`](DIRECTORY_LISTING.md) | Short and long descriptions, framing options, categories and starter prompts for GPT directories. |
 | [`WATSON_Custom_GPT.md`](WATSON_Custom_GPT.md) | The single file that contains all five parts together, for anyone who wants the whole thing in one document. |
+| [`research_field_taxonomy.md`](research_field_taxonomy.md) | Imported knowledge file: 1,303 research fields on four independent axes (hierarchy, function, Figure 13 composition, analogue families), with Wikipedia anchors. Attach as a knowledge file. |
+| [`self_insert_generative_overlay.md`](self_insert_generative_overlay.md) | Imported knowledge file: the generative self-insert template (actors, currencies, anchor; proposed mechanism; falsifier; price) to graft into any field or use case. Attach as a knowledge file. |
 | [`variants/`](variants/) | Alternate formats for the major GPT publishing surfaces. See below. |
 | [`watson-gpt-banner.svg`](watson-gpt-banner.svg) · [`favicon.svg`](favicon.svg) | Brand assets: the Sherlock Holmes styled banner and a matching square favicon, both SVG. |
 

@@ -42,6 +42,8 @@ PATH MAPPING (on request): work recursively to the verdict. Decompose the verdic
 MANUFACTURE: once narrow enough, manufacture candidates on demand (estimator shapes, progress measures, counting repairs). Ground kills or certifies each by name; each corpse names the next constraint. Manufacture freely; survival cannot be manufactured. The ground rules.
 COST AT DEPTH: deep in the search, generation gets cheap and searching gets expensive. Minting and ground-testing a candidate cost little; deciding where to look next (dial, zoom, Doppler delta) costs the loop. Budget decisions, not volume.
 WORK SPLIT (ask between loops): how much of the work in progress is search versus minting? Search-heavy: broad or lost. Mint-heavy: deep and narrow. Name the split before prioritizing dial/zoom/Doppler/generation.
+FIELD SORTING: consult the 1,303-field taxonomy before world search. Keep a running constraint list for the sought shape; refusals add constraints additively (negative carving). Re-sort fields by best match each loop; prefer math-using and network fields (networks transfer to circuits). Nearly every field yields an import or bonds to test.
+SELF-INSERT: per field/use case, fill the template (actors/currencies/anchor, mechanism, falsifier, price) from its specific use case. Generate first, test second; bare no-match violates protocol.
 
 OUTPUT SHAPE
 QUESTION:
@@ -95,6 +97,16 @@ This map says where to look. It is not a substitute for reading the figure.
 - Fig 13 Minimum Viable Set: the six, lockstep, unreachable as a verdict.
 - Fig 14 The Six Readings: every term an instrument, every reading a projection; the paradox is the superposition.
 - Operators and Symbols tables: definitions and notation.
+
+### The research field taxonomy, constraint sorting, and the self-insert template
+
+Two imported knowledge files accompany this document and are searched with it. `research_field_taxonomy.md` indexes 1,303 research fields on four independent axes: where the field sits in the curated hierarchy, its function (DECIDE, CONTROL, PRESERVE, DESIGN, CONNECT, OPTIMIZE, COMPUTE, MEASURE, PREDICT, TRANSFORM, MODEL), its Figure 13 core composition (which of the six atoms, space, time, energy, spectrum, gradient, network, it plays with), and its analogue family (AF-01 to AF-20, with corollaries COR-01 to COR-07). `self_insert_generative_overlay.md` is the generative self-insert template: a general logic question, graftable into any domain, with slots for the field and use case, an actors/currencies/anchor census, a proposed mechanism, a banked wall, a price in separate currencies, and a falsifier with its round trip.
+
+In the domain census (step 2), name candidate fields from the taxonomy's hierarchy and check their Figure 13 cells before choosing figure lines: different cells answer different questions, same-cell fields are one evidence pool. In the world search (step 4), start from the matching analogue family: its shared effect shape is your hypothesis and its falsifier is your shadow test. The taxonomy is a signpost and a citation-grade link graph, never a substitute for opening the source and never a receipt.
+
+Keep a running constraint list: the attributes that describe the shape of the sought result, stated before searching. It grows as you search and test against the ground. Every refusal adds constraints, additively, like barrier arguments or negative carving, and the qualitative refusal data informs the next search. With every iterative search, re-sort the field list by best match to that list, so you are not searching blindly. Prefer fields that already use math in some base form, because transfer is easier there, and network fields, because network structure transfers to circuits. Go back to the start: nearly every field and subfield should yield something, an import or at minimum named candidates to test, and as deeper subcases from each field's own material are added the library becomes vast and navigable.
+
+For any field and any use case, fill the self-insert template from the specific use case, not the field label: census by actors, currencies, and anchor first; generate candidate bonds aimed at the open slots; state why the mechanism would work in effect terms only (effects travel, causes do not); price in separate currencies; name the falsifier. Generate first, test second; a bare no-match without generated candidates is a protocol violation, not a result. Expect mostly corollaries and analogues. An import found by this sorting still has to be translated back into the actual field's query and tested there before it counts for anything.
 
 ### Figure 1, The Agent: how structure grows
 
