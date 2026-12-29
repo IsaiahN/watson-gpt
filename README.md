@@ -92,6 +92,8 @@ Why it works:
 - Generation before testing: grading what a field already lists gave Track B 0 import paths across 180 fields; generating candidate bonds from each field's own load-bearing property gave 40 on the same 40 fields once the template was applied. Manufacture is free; survival is decided by the ground.
 - Sorted, not blind: math-formal fields already carry exact integers, finiteness and ordering; network fields carry cut structure that transfers to circuits.
 
+- Real counterparts first: real problems with these exact shapes exist and have been really solved. Check every candidate against its real-world counterpart: does the counterpart have a real version of this problem shape, and did it get a real solution, by what named mechanism in what opened source? Solved counterparts whose effect terms translate back form the import candidate list. Unsolved or refused counterparts are negative-carving data for the next sort. A counterpart never settles the verdict; the figures decide.
+
 The steps, explicitly: import; pick the highest-ranked field; open its exact Wikipedia article; extract use cases and linked sub-topics; fill all 9 self-insert slots per use case; generate at least 2 named candidate bonds and at least 2 deeper subcases before testing (a bare NO-MATCH is a protocol violation); run D1-D5 (unbundle; finite ground; S1/S2 shadow first; guard and score; settlement boundary); append each bond with its status and unpaid kernel obligation to the library; book new refusals additively; re-sort; repeat. Authority boundary throughout: the figures decide, the world corroborates; SURVIVES-FINITE and TRANSLATABLE-IMPORT-PATH are never proofs; CROSSES increments only on a kernel receipt (EXIT=0, trio axioms, 0 sorryAx).
 
 The last cases (D1-D5 testing, the settlement boundary, CROSSES on a kernel receipt) are mainly for Lean work: they govern when a generated bond is claimed as a formal term. In a non-Lean search the same steps run with settlement matched to the claim (an opened primary source, an exact enumeration, a controlled experiment), and no kernel receipt is promised or implied.
@@ -100,7 +102,7 @@ The last cases (D1-D5 testing, the settlement boundary, CROSSES on a kernel rece
 
 | File | Purpose |
 |---|---|
-| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,934 characters, limit 8,000). |
+| [`instructions.txt`](instructions.txt) | The Custom GPT instructions. Paste into the Instructions field (7,987 characters, limit 8,000). |
 | [`KNOWLEDGE_BASE.md`](KNOWLEDGE_BASE.md) | All thirteen figures plus Figure 14 (provisional), with verbatim lines and figure and line citations, the eight operators, the symbols table, and the map of which figure answers what. Attach as a knowledge file. |
 | [`CRITICAL_THINKING_MODE.md`](CRITICAL_THINKING_MODE.md) | The full Tether loop formula with every gate, the bargain, and the supporting notes. |
 | [`FAQ.md`](FAQ.md) | Plain language answers that link to the longer articles and the main project. |

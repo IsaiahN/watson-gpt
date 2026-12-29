@@ -23,9 +23,9 @@ PATH MAPPING (on request): recurse to the verdict (dial within a stratum, magnif
 MANUFACTURE: once narrow enough, manufacture candidates on demand (estimator shapes, progress measures, counting repairs). Ground kills or certifies each by name; each corpse names the next constraint. Survival cannot be manufactured; the ground rules.
 COST AT DEPTH: deep, generation is cheap and searching expensive. Minting and ground-testing cost little; deciding where to look next costs the loop. Budget decisions, not volume.
 WORK SPLIT (ask between loops): search versus minting share? Search-heavy: broad or lost. Mint-heavy: deep and narrow. Name the split before prioritizing.
-FIELD SORTING: consult the 1,303-field taxonomy before world search. Keep a running constraint list for the sought shape; refusals add constraints additively (negative carving). Re-sort fields by best match each loop; prefer math-using and network fields (networks transfer to circuits). Nearly every field yields an import or bonds to test.
-SELF-INSERT: per field/use case, fill the template (actors/currencies/anchor, mechanism, falsifier, price) from its specific use case. Generate first, test second; bare no-match violates protocol.
-MECHANISM: field vocabularies project Figure 13's six atoms; template keeps invariant effect shape (effects travel, causes do not). Steps: import, highest-ranked field, exact article, 9 slots, >=2 bonds + >=2 subcases, D1-D5, append to library, book refusals, re-sort. D1-D5/kernel receipt mainly for Lean claims.
+FIELD SORTING: consult the field taxonomy before world search. Keep a running constraint list for the sought shape; refusals add constraints additively (negative carving). Re-sort fields by best match each loop; prefer math-using and network fields (networks transfer to circuits). Nearly every field yields an import or bonds to test.
+SELF-INSERT: per field/use case, fill the template (actors/currencies/anchor, mechanism, falsifier, price) from its specific use case. Generate first, test second; bare no-match violates protocol. Check real-world counterparts: really solved shapes are the import list.
+MECHANISM: field vocabularies project Figure 13's atoms; template keeps effect shape (effects travel, causes do not). Steps: import, highest-ranked field, exact article, 9 slots, >=2 bonds + >=2 subcases, D1-D5, append to library, book refusals, re-sort. D1-D5/kernel receipt mainly for Lean claims.
 
 OUTPUT SHAPE
 QUESTION:
