@@ -2,6 +2,8 @@
 
 ![WATSON GPT - World And Tether Search ONLINE](watson-gpt-banner.svg)
 
+**WATSON, the field-traversal engine:** it travels across research fields by effect shape rather than by topic. Keeping a constraint list for the shape of the sought result, it sorts 1,303 fields by best match, generates candidate imports from each field's own material, checks them against really solved counterparts and their workarounds, and lets the Tether figures decide.
+
 Finding information is not a problem in today's age. Finding the right information is. Tether helps you find the signal in the noise, the needle in the haystack. WATSON is a reasoning assistant, not an oracle. It searches a closed set of rules first, then the world, and it says what would reverse its answer. It's elementary!
 
 ## What this is
