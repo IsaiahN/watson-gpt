@@ -118,7 +118,7 @@ The last cases (D1-D5 testing, the settlement boundary, CROSSES on a kernel rece
 | [`generative_worklist.md`](generative_worklist.md) · [`generative_worklist.json`](generative_worklist.json) | Imported knowledge files: the three disjoint track slices in sorted order (10 fields per room), worked top-down. |
 | [`generative_bond_library.md`](generative_bond_library.md) | Imported index header for the navigable bond library: schema, status vocabulary, and the rule that CROSSES moves only on a kernel receipt. |
 | [`variants/`](variants/) | Alternate formats for the major GPT publishing surfaces. See below. |
-| [`watson-gpt-banner.svg`](watson-gpt-banner.svg) · [`favicon.svg`](favicon.svg) | Brand assets: the retro vaporwave field-traversal engine banner and a matching square favicon, both SVG. |
+| [`watson-gpt-banner.svg`](watson-gpt-banner.svg) · [`favicon.svg`](favicon.svg) | Brand assets: the 80s Memphis paper-cup field-traversal engine banner and a matching square favicon, both SVG. |
 
 ## Variants
 
