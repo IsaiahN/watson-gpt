@@ -8,7 +8,7 @@ Finding information is not a problem in today's age. Finding the right informati
 
 ## What this is
 
-WATSON is a Custom GPT built on the [Tether](https://github.com/IsaiahN/tether), a recursive, domain agnostic, self consistent metatheory that behaves as a barrier theorem, with a CPU only recursive self improvement agent as its instantiation. The arrangement of a search, not the quantity of data, is what makes it useful. A cookbook is not a chef. Text records what someone concluded, not the process that got them there.
+WATSON is a Custom GPT built on the [Tether](https://github.com/IsaiahN/tether), a recursive, domain agnostic, self consistent metatheory that behaves as a barrier theorem, with a CPU only recursive self improvement agent as its instantiation. The Tether figures it reads come in two layers: the V4 slides are the presentation layer, and the original long texts are kept verbatim as `FIGURES_TEXT_ARCHIVE_pre-V4.md` in the tether repository's figures folder (source commit `9d5e269d`), so nothing depends on git history alone; where a slide and the archive disagree on a rule, the archive and the code outrank the slide. The arrangement of a search, not the quantity of data, is what makes it useful. A cookbook is not a chef. Text records what someone concluded, not the process that got them there.
 
 This repository holds the GPT's instructions, its knowledge base, the full formula used in Critical Thinking Mode, the FAQ, and the copy used to list the GPT in directories. It also carries a few format variants for the different places a GPT can be published.
 
